@@ -1,13 +1,11 @@
 #include <stdio.h>
-
-int main() {
-    FILE *fp;
-    
-    fp=fopen("student.txt","w");
-    
-    fprintf(fp," I AM FROM PATNA DISTRICT");
-    
-    fclose(fp);
-    
-    return 0;
+void main()
+{
+	int i=10;
+	for( i=10;i>=1;i--)
+	{
+		printf("%d\n",i);
+	}
+	    
+	
 }
