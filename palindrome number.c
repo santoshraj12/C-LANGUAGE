@@ -10,6 +10,4 @@ void main()
 	h=r*100+t*10+k;
 	if(a==h)
 		printf(" palindrome number")
-	else
-		printf(" Not palindrome number")
 }
